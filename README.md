@@ -9,9 +9,7 @@ Two small datasets about what a VPS actually costs after the first term and afte
 
 ## Where the data came from
 
-The renewal-price table is reproduced from the table on the ServerBudget page [First-term price vs renewal price at 10 VPS providers](https://serverbudget.com/vps-renewal-price), which also carries each provider's official pricing-page link.
-
-The state sales-tax table is reproduced from the second table on the ServerBudget page [VPS Price Sales Tax: What the Advertised Price Actually Costs After Tax](https://serverbudget.com/vps-price-sales-tax), which also shows the after-tax worked examples.
+Both tables are copied from ServerBudget's [VPS renewal-price comparison](https://serverbudget.com/vps-renewal-price) and [state sales-tax comparison](https://serverbudget.com/vps-price-sales-tax), which also carry the official provider links and the worked after-tax examples.
 
 ## Checked dates
 
